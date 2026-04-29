@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student CRUD App</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>Student Management</h1>
+        <p>Use this page to create, read, update, and delete students.</p>
+    </header>
+
+    <main>
+        <section class="panel">
+            <h2>Create Student</h2>
+            <form id="create-form">
+                <label>Name</label>
+                <input type="text" id="create-name" required />
+                <label>Email</label>
+                <input type="email" id="create-email" required />
+                <label>Course</label>
+                <input type="text" id="create-course" required />
+                <button type="submit">Create</button>
+            </form>
+        </section>
+
+        <section class="panel split">
+            <div>
+                <h2>Get Student by ID</h2>
+                <form id="get-by-id-form">
+                    <label>ID</label>
+                    <input type="number" id="view-id" min="1" required />
+                    <button type="submit">Fetch</button>
+                </form>
+            </div>
+            <div>
+                <h2>Delete Student</h2>
+                <form id="delete-form">
+                    <label>ID</label>
+                    <input type="number" id="delete-id" min="1" required />
+                    <button type="submit">Delete</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Update Student</h2>
+            <form id="update-form">
+                <label>ID</label>
+                <input type="number" id="update-id" min="1" required />
+                <label>Name</label>
+                <input type="text" id="update-name" required />
+                <label>Email</label>
+                <input type="email" id="update-email" required />
+                <label>Course</label>
+                <input type="text" id="update-course" required />
+                <button type="submit">Update</button>
+            </form>
+        </section>
+
+        <section class="panel">
+            <div class="toolbar">
+                <h2>All Students</h2>
+                <button id="fetch-all">Refresh list</button>
+            </div>
+            <div id="results"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Spring Boot JDBC CRUD with PostgreSQL and frontend.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
